@@ -1,0 +1,5 @@
+# Ignore test folder and Python virtual environment
+test_folder/
+.venv/
+*.zip
+/__pycache__/
